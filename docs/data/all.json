@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T15:15:31.213711+00:00",
+  "generated_at": "2026-12-16T09:25:55.300357+00:00",
   "indicators": [
     {
       "code": "WB_PORT_TRAFFIC_CHN",
@@ -15590,13 +15590,13 @@
       "region": "EU",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 794.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 925.0,
         "max_date": "2022-07-01",
         "max_value": 2343.0,
         "min_date": "2026-10-01",
-        "min_value": 794.0,
-        "yoy_change_pct": -16.8
+        "min_value": 804.0,
+        "yoy_change_pct": -15.7
       },
       "observations": [
         {
@@ -15961,19 +15961,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1306.0
+          "value": 1303.0
         },
         {
           "date": "2026-08-01",
-          "value": 1172.0
+          "value": 1173.0
         },
         {
           "date": "2026-09-01",
-          "value": 919.0
+          "value": 914.0
         },
         {
           "date": "2026-10-01",
-          "value": 794.0
+          "value": 804.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 925.0
         }
       ]
     },
@@ -15986,13 +15990,13 @@
       "region": "미국 동부",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 1525.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 1580.0,
         "max_date": "2025-10-01",
         "max_value": 3166.0,
         "min_date": "2021-01-01",
         "min_value": 1308.0,
-        "yoy_change_pct": -51.8
+        "yoy_change_pct": -17.2
       },
       "observations": [
         {
@@ -16357,19 +16361,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1740.0
+          "value": 1742.0
         },
         {
           "date": "2026-08-01",
-          "value": 1563.0
+          "value": 1589.0
         },
         {
           "date": "2026-09-01",
-          "value": 1547.0
+          "value": 1556.0
         },
         {
           "date": "2026-10-01",
-          "value": 1525.0
+          "value": 1467.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1580.0
         }
       ]
     },
@@ -16382,13 +16390,13 @@
       "region": "미국 서부",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 2269.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 2421.0,
         "max_date": "2025-10-01",
         "max_value": 4723.0,
         "min_date": "2019-09-01",
         "min_value": 1548.0,
-        "yoy_change_pct": -52.0
+        "yoy_change_pct": -21.2
       },
       "observations": [
         {
@@ -16753,19 +16761,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 2584.0
+          "value": 2559.0
         },
         {
           "date": "2026-08-01",
-          "value": 2541.0
+          "value": 2521.0
         },
         {
           "date": "2026-09-01",
-          "value": 1874.0
+          "value": 1866.0
         },
         {
           "date": "2026-10-01",
-          "value": 2269.0
+          "value": 2281.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 2421.0
         }
       ]
     },
@@ -16778,13 +16790,13 @@
       "region": "베트남",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 1169.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 1119.0,
         "max_date": "2021-09-01",
         "max_value": 3277.0,
         "min_date": "2019-06-01",
         "min_value": 394.0,
-        "yoy_change_pct": -0.3
+        "yoy_change_pct": 4.9
       },
       "observations": [
         {
@@ -17149,11 +17161,11 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1318.0
+          "value": 1342.0
         },
         {
           "date": "2026-08-01",
-          "value": 1277.0
+          "value": 1285.0
         },
         {
           "date": "2026-09-01",
@@ -17161,7 +17173,11 @@
         },
         {
           "date": "2026-10-01",
-          "value": 1169.0
+          "value": 1165.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1119.0
         }
       ]
     },
@@ -17174,13 +17190,13 @@
       "region": "일본",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 1269.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 1236.0,
         "max_date": "2022-10-01",
         "max_value": 1723.0,
         "min_date": "2020-09-01",
         "min_value": 712.0,
-        "yoy_change_pct": 41.0
+        "yoy_change_pct": 24.2
       },
       "observations": [
         {
@@ -17545,19 +17561,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 1104.0
+          "value": 1079.0
         },
         {
           "date": "2026-08-01",
-          "value": 1255.0
+          "value": 1230.0
         },
         {
           "date": "2026-09-01",
-          "value": 1170.0
+          "value": 1180.0
         },
         {
           "date": "2026-10-01",
-          "value": 1269.0
+          "value": 1257.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1236.0
         }
       ]
     },
@@ -17570,13 +17590,13 @@
       "region": "중국",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 1767.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 1829.0,
         "max_date": "2022-03-01",
         "max_value": 2975.0,
         "min_date": "2019-07-01",
         "min_value": 630.0,
-        "yoy_change_pct": 47.7
+        "yoy_change_pct": 57.4
       },
       "observations": [
         {
@@ -17925,7 +17945,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 1226.0
+          "value": 1227.0
         },
         {
           "date": "2026-04-01",
@@ -17937,23 +17957,27 @@
         },
         {
           "date": "2026-06-01",
-          "value": 1573.0
+          "value": 1572.0
         },
         {
           "date": "2026-07-01",
-          "value": 1616.0
+          "value": 1631.0
         },
         {
           "date": "2026-08-01",
-          "value": 1517.0
+          "value": 1516.0
         },
         {
           "date": "2026-09-01",
-          "value": 1710.0
+          "value": 1723.0
         },
         {
           "date": "2026-10-01",
-          "value": 1767.0
+          "value": 1806.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1829.0
         }
       ]
     },
@@ -17966,13 +17990,13 @@
       "region": "EU",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 4549.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 4377.0,
         "max_date": "2022-06-01",
         "max_value": 13599.0,
         "min_date": "2020-08-01",
         "min_value": 1837.0,
-        "yoy_change_pct": 47.5
+        "yoy_change_pct": 36.0
       },
       "observations": [
         {
@@ -18337,19 +18361,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 5481.0
+          "value": 5448.0
         },
         {
           "date": "2026-08-01",
-          "value": 4952.0
+          "value": 4925.0
         },
         {
           "date": "2026-09-01",
-          "value": 5010.0
+          "value": 4980.0
         },
         {
           "date": "2026-10-01",
-          "value": 4549.0
+          "value": 4458.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 4377.0
         }
       ]
     },
@@ -18362,13 +18390,13 @@
       "region": "미국 동부",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 9455.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 10251.0,
         "max_date": "2022-03-01",
         "max_value": 15341.0,
         "min_date": "2020-05-01",
         "min_value": 3238.0,
-        "yoy_change_pct": 84.9
+        "yoy_change_pct": 95.4
       },
       "observations": [
         {
@@ -18733,19 +18761,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 7925.0
+          "value": 7903.0
         },
         {
           "date": "2026-08-01",
-          "value": 9421.0
+          "value": 9368.0
         },
         {
           "date": "2026-09-01",
-          "value": 9343.0
+          "value": 9265.0
         },
         {
           "date": "2026-10-01",
-          "value": 9455.0
+          "value": 9236.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 10251.0
         }
       ]
     },
@@ -18758,13 +18790,13 @@
       "region": "미국 서부",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 9377.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 10128.0,
         "max_date": "2021-12-01",
         "max_value": 15671.0,
         "min_date": "2019-11-01",
         "min_value": 2971.0,
-        "yoy_change_pct": 82.3
+        "yoy_change_pct": 95.3
       },
       "observations": [
         {
@@ -19129,19 +19161,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 8675.0
+          "value": 8799.0
         },
         {
           "date": "2026-08-01",
-          "value": 8470.0
+          "value": 8744.0
         },
         {
           "date": "2026-09-01",
-          "value": 9377.0
+          "value": 9314.0
         },
         {
           "date": "2026-10-01",
-          "value": 9377.0
+          "value": 9243.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 10128.0
         }
       ]
     },
@@ -19154,13 +19190,13 @@
       "region": "베트남",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 1504.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 1523.0,
         "max_date": "2022-07-01",
         "max_value": 2423.0,
         "min_date": "2019-11-01",
         "min_value": 583.0,
-        "yoy_change_pct": 1.8
+        "yoy_change_pct": -1.8
       },
       "observations": [
         {
@@ -19509,7 +19545,7 @@
         },
         {
           "date": "2026-03-01",
-          "value": 1401.0
+          "value": 1400.0
         },
         {
           "date": "2026-04-01",
@@ -19521,11 +19557,11 @@
         },
         {
           "date": "2026-06-01",
-          "value": 1650.0
+          "value": 1655.0
         },
         {
           "date": "2026-07-01",
-          "value": 1729.0
+          "value": 1724.0
         },
         {
           "date": "2026-08-01",
@@ -19533,11 +19569,15 @@
         },
         {
           "date": "2026-09-01",
-          "value": 1414.0
+          "value": 1439.0
         },
         {
           "date": "2026-10-01",
-          "value": 1504.0
+          "value": 1453.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 1523.0
         }
       ]
     },
@@ -19550,13 +19590,13 @@
       "region": "일본",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 565.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 597.0,
         "max_date": "2020-06-01",
         "max_value": 1385.0,
         "min_date": "2025-10-01",
         "min_value": 549.0,
-        "yoy_change_pct": 2.9
+        "yoy_change_pct": 5.9
       },
       "observations": [
         {
@@ -19921,19 +19961,23 @@
         },
         {
           "date": "2026-07-01",
-          "value": 721.0
+          "value": 732.0
         },
         {
           "date": "2026-08-01",
-          "value": 678.0
+          "value": 685.0
         },
         {
           "date": "2026-09-01",
-          "value": 627.0
+          "value": 634.0
         },
         {
           "date": "2026-10-01",
-          "value": 565.0
+          "value": 554.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 597.0
         }
       ]
     },
@@ -19946,13 +19990,13 @@
       "region": "중국",
       "source_url": "https://www.nlic.go.kr/nlic/seaDmstcOcn.action",
       "stats": {
-        "latest_date": "2026-10-01",
-        "latest_value": 478.0,
+        "latest_date": "2026-11-01",
+        "latest_value": 499.0,
         "max_date": "2021-12-01",
         "max_value": 1386.0,
-        "min_date": "2020-06-01",
-        "min_value": 470.0,
-        "yoy_change_pct": -6.3
+        "min_date": "2026-10-01",
+        "min_value": 463.0,
+        "yoy_change_pct": 0.8
       },
       "observations": [
         {
@@ -20321,15 +20365,19 @@
         },
         {
           "date": "2026-08-01",
-          "value": 639.0
+          "value": 631.0
         },
         {
           "date": "2026-09-01",
-          "value": 504.0
+          "value": 510.0
         },
         {
           "date": "2026-10-01",
-          "value": 478.0
+          "value": 463.0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 499.0
         }
       ]
     },
